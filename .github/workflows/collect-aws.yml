@@ -2,13 +2,13 @@ name: Collect AWS reports
 
 on:
   schedule:
-    - cron:  '12 9 * * *'
+    - cron:  '12 9 3 * *'
   workflow_dispatch:
     inputs:
       instanceTypes:
         description: 'Instance types pattern'
         required: true
-        default: 't*'
+        default: 't*,m*,r*'
         type: string
       spotCap:
         description: 'Spot pricing cap as percentage of full price (0 to 1)'
